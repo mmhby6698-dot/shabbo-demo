@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شب‌بو | گل‌فروشی و دسته‌گل‌سازی، تهران</title>
+<meta name="description" content="گل‌فروشی شب‌بو در کریمخان تهران: دسته‌گلت را خودت بچین، کاغذ و کارت را انتخاب کن و بازهٔ تحویل امروز یا فردا را بزن.">
+<meta name="theme-color" content="#fbfaf6">
+<meta property="og:title" content="شب‌بو | دسته‌گلی که خودت می‌چینی">
+<meta property="og:description" content="گل فصل، دسته‌گل‌ساز آنلاین و تحویل در بازهٔ دوساعته در تهران.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:url" content="https://mmhby6698-dot.github.io/shabbo-demo/">
+<meta property="og:image" content="https://mmhby6698-dot.github.io/shabbo-demo/img/og.jpg">
+<link rel="canonical" href="https://mmhby6698-dot.github.io/shabbo-demo/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Parastoo-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Sahel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Florist","name":"گل‌فروشی شب‌بو (نمونهٔ نمایشی)","description":"نمونه‌کار طراحی سایت شاپینو؛ فروشگاه واقعی نیست.","address":{"@type":"PostalAddress","addressLocality":"تهران","addressCountry":"IR"},"url":"https://mmhby6698-dot.github.io/shabbo-demo/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<div class="strip">نمونه‌کار شاپینو؛ سفارش، تحویل و پرداخت در این سایت واقعی نیست</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#" aria-label="شب‌بو، صفحهٔ اصلی">
+    <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M20 46V14" stroke="#17332b" stroke-width="2" fill="none"/><path d="M20 34c-5-1-8-4-8-8 5 1 8 4 8 8zM20 28c5-1 8-4 8-8-5 1-8 4-8 8z" fill="#7b8a4e"/><g fill="#e2604a"><circle cx="20" cy="6" r="4"/><circle cx="15" cy="11" r="3.6"/><circle cx="25" cy="11" r="3.6"/><circle cx="20" cy="15" r="3.2"/></g></svg>
+    شب‌بو
+  </a>
+  <nav class="nav" id="nav" aria-label="منوی اصلی">
+    <a href="#build">دسته‌گل‌ساز</a>
+    <a href="#ready">دسته‌های آماده</a>
+    <a href="#weekly">اشتراک هفتگی</a>
+    <a href="#care">نگهداری</a>
+  </nav>
+  <button class="burger" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <figure class="hero-pic">
+    <picture><source media="(max-width:760px)" srcset="img/hero-sm.webp"><img src="img/hero.webp" width="1100" height="1467" alt="سطل‌های فلزی پر از گل رز، گل گندم و شاخه‌های سبز جلوی دیوار تیرهٔ گل‌فروشی" fetchpriority="high"></picture>
+  </figure>
+  <div class="hero-txt">
+    <p class="kick">گل‌فروشی کوچک · کریمخان، تهران</p>
+    <h1>دسته‌گلی که<br><span>خودت</span> می‌چینی.</h1>
+    <p class="lead">هر صبح ساعت شش از بازار گل محلاتی می‌خریم، تا ظهر می‌چینیم و عصر می‌رسانیم. گل را شما انتخاب می‌کنید، کاغذ و روبان را هم؛ ما فقط سلیقه‌تان را محکم می‌بندیم.</p>
+    <div class="btns">
+      <a class="btn coral" href="#build">شروع دسته‌گل‌سازی</a>
+      <a class="btn link" href="#ready">یا یک دستهٔ آماده</a>
+    </div>
+    <p class="today" id="todayNote"></p>
+  </div>
+</section>
+
+<section class="build" id="build"><div class="wrap">
+  <header class="b-h">
+    <span class="num">۰۱</span>
+    <div><h2>دسته‌گل‌ساز</h2><p>شاخه‌ها را بشمارید، کاغذ را انتخاب کنید و بازهٔ تحویل را بزنید. حداقل ۷ و حداکثر ۴۱ شاخه.</p></div>
+  </header>
+  <div class="b-grid">
+    <div class="b-steps">
+      <h3 class="st">گل‌ها</h3>
+      <ul class="flowers" id="flowers"></ul>
+      <h3 class="st">کاغذ کادو</h3>
+      <div class="papers" id="papers" role="group" aria-label="کاغذ کادو"></div>
+      <h3 class="st"><label for="card">متن کارت <small id="cardLen">(۰ از ۱۲۰)</small></label></h3>
+      <textarea id="card" maxlength="120" rows="2" placeholder="مثلاً: تولدت مبارک، مامان‌جان"></textarea>
+      <h3 class="st">بازهٔ تحویل</h3>
+      <div class="slots" id="slots" role="group" aria-label="بازهٔ تحویل"></div>
+    </div>
+    <aside class="b-out">
+      <div class="stage" aria-hidden="true"><svg id="bq" viewBox="0 0 300 360"></svg></div>
+      <dl class="b-sum">
+        <div><dt>شاخه‌ها</dt><dd id="sStems">۰</dd></div>
+        <div><dt>کاغذ</dt><dd id="sPaper">—</dd></div>
+        <div><dt>تحویل</dt><dd id="sSlot">—</dd></div>
+      </dl>
+      <p class="warn" id="warn" role="status"></p>
+      <p class="b-price"><span>جمع با پیک</span><b id="sPrice">—</b></p>
+      <a class="btn coral wide" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">سفارش در واتساپ (نمایشی)</a>
+      <p class="fine">رنگ دقیق گل‌ها به بازار همان روز بستگی دارد؛ اگر گلی نبود، قبل از بستن زنگ می‌زنیم.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="ready" id="ready"><div class="wrap">
+  <header class="b-h"><span class="num">۰۲</span><div><h2>دسته‌های آماده</h2><p>برای وقتی که فرصت چیدن ندارید. هر کدام همان روز بسته می‌شود.</p></div></header>
+  <div class="masonry" id="masonry"></div>
+</div></section>
+
+<section class="weekly" id="weekly"><div class="wrap w-grid">
+  <img src="img/peony-wrap.webp" width="700" height="700" loading="lazy" alt="دسته‌های گل صد تومانی صورتی پیچیده در کاغذ سبز">
+  <div>
+    <span class="num light">۰۳</span>
+    <h2>اشتراک گل هفتگی</h2>
+    <p>هر شنبه یک دستهٔ کوچک گل فصل، دم در خانه یا دفتر. هفتهٔ بعد که آمدیم، گل قبلی را اگر خواستید می‌بریم و کمپوست می‌کنیم.</p>
+    <ul class="plans">
+      <li><b>کوچک</b><span>۹ شاخه، برای میز کار</span><em>۱٬۸۰۰٬۰۰۰ تومان در ماه</em></li>
+      <li><b>خانه</b><span>۱۵ شاخه با گلدان شیشه‌ای اول</span><em>۲٬۹۰۰٬۰۰۰ تومان در ماه</em></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="care" id="care"><div class="wrap c-grid">
+  <div><span class="num">۰۴</span><h2>گل را چطور زنده نگه داریم؟</h2><p class="sub">یادداشتی که روی هر دسته می‌چسبانیم.</p><img src="img/f-lav.webp" width="600" height="600" loading="lazy" alt="شاخهٔ اسطوخودوس در گلدان شیشه‌ای کوچک روی میز چوبی در نور عصر"></div>
+  <ol class="tips">
+    <li><b>ته ساقه را مورب ببرید</b>با چاقوی تیز، نه قیچی؛ دو سانت، زیر آب روان.</li>
+    <li><b>آب را یک روز در میان عوض کنید</b>گلدان را هم بشویید؛ لزجی آب گل را زودتر می‌کشد.</li>
+    <li><b>برگ‌های زیر آب را بکنید</b>هیچ برگی نباید داخل آب بماند.</li>
+    <li><b>دور از میوه و بخاری</b>گاز اتیلن موز و سیب، و گرمای بخاری، گل را دو روز زودتر باز می‌کند.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap f-grid">
+  <div><p class="f-logo">شب‌بو</p><p>تهران، کریمخان، نبش کوچهٔ گل <small>(آدرس نمایشی)</small><br>هر روز ۹ تا ۲۱ · <a href="tel:+989120000000" dir="ltr">0912 000 0000</a> · <span dir="ltr">@shabbo.demo</span></p></div>
+  <p class="demo">شب‌بو یک گل‌فروشی فرضی است و این سایت نمونه‌کار طراحی <a href="https://mmhby6698-dot.github.io/shopino-web/">شاپینو</a> است. سفارش‌ها، تحویل و پرداخت واقعی نیستند. عکس‌ها از Pexels؛ <a href="PHOTO-CREDITS.txt">فهرست عکس‌ها</a>.</p>
+</div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
